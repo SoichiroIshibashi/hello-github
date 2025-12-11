@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(start index.html)",
+      "Bash(move:*)",
+      "Bash(move hello_test.py day1)",
+      "Bash(dir:*)",
+      "Bash(tree:*)",
+      "Bash(pip install:*)",
+      "Bash(bash:*)",
+      "Bash(sh:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

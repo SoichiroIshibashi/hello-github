@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 2 レッスン - ToDoアプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>ToDoアプリ</h1>
+        <p>Claude Code Day 2 レッスン</p>
+
+        <div class="todo-section">
+            <h2>タスクリスト</h2>
+            <ul class="todo-list">
+                <li class="todo-item">
+                    <span class="task-text">Write toolを学ぶ</span>
+                    <button class="edit-btn">編集</button>
+                </li>
+                <li class="todo-item">
+                    <span class="task-text">Edit toolを学ぶ</span>
+                    <button class="edit-btn">編集</button>
+                </li>
+                <li class="todo-item completed">
+                    <span class="task-text">複数ファイル編集を学ぶ</span>
+                    <button class="edit-btn">編集</button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="edit-form" id="editForm" style="display: none;">
+            <h3>タスクを編集</h3>
+            <input type="text" id="editInput" placeholder="新しいタスク内容を入力">
+            <div class="form-buttons">
+                <button class="save-btn">保存</button>
+                <button class="cancel-btn">キャンセル</button>
+            </div>
+        </div>
+
+        <div class="stats-section">
+            <h2>学習統計</h2>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">完了:</span>
+                    <span class="stat-value">1/3</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">進捗:</span>
+                    <span class="stat-value">33%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
