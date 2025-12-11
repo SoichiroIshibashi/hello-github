@@ -11,7 +11,8 @@
       "Bash(bash:*)",
       "Bash(sh:*)",
       "Bash(git config:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
     ]
   }
 }
